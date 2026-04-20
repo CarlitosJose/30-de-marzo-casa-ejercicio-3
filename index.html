@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ejercicio 3: Encuesta del Viaje de Promoción</title>
+    <link rel="icon" href="imagenes/fondo_escudo.png">
+</head>
+<body>
+    <main>
+        <h1>Encuesta del Viaje de Fin de Año</h1>
+        <form>
+            <label for="nombre">Nombre del alumno:</label>
+            <input type="text" id="nombre" name="nombre" required><br><br>
+
+            <p>¿A dónde deberíamos viajar?</p>
+            <input type="radio" id="sucre" name="destino" value="Sucre">
+            <label for="sucre">Sucre</label><br>
+            <input type="radio" id="tarija" name="destino" value="Tarija">
+            <label for="tarija">Tarija</label><br>
+            <input type="radio" id="cochabamba" name="destino" value="Cochabamba">
+            <label for="cochabamba">Cochabamba</label><br><br>
+
+            <p>¿Qué actividades prefieres? (Puedes seleccionar varias)</p>
+            <input type="checkbox" id="piscina" name="actividades" value="Piscina">
+            <label for="piscina">Piscina</label><br>
+            <input type="checkbox" id="museos" name="actividades" value="Museos">
+            <label for="museos">Museos</label><br>
+            <input type="checkbox" id="fiestas" name="actividades" value="Fiestas">
+            <label for="fiestas">Fiestas</label><br>
+            <input type="checkbox" id="tours" name="actividades" value="Tours">
+            <label for="tours">Tours</label><br><br>
+
+            <button type="submit">Enviar</button>
+        </form>
+        <p><a href="https://turismo.com" target="_blank">Ver cotizaciones en turismo.com</a></p>
+    </main>
+    <footer>
+        <address>Creado por [Jose Fernando Carlos Choque]</address>
+    </footer>
+</body>
+</html>
